@@ -1,0 +1,160 @@
+{
+  "feedback": [
+    {
+      "mensaje": "nada interesante y de ti?",
+      "respuesta": "Yo también estoy bien, listo para charlar contigo. ¿Hay algo de lo que te gustaría hablar?",
+      "accion_rl": "responder_tema",
+      "calificacion": -1
+    },
+    {
+      "mensaje": "hola",
+      "respuesta": "¿Sabías que el nombre “Python” se inspiró en la serie de humor británica *Monty Python’s Flying Circus*? ¿Cómo va tu día hasta ahora?",
+      "accion_rl": "profundizar_tema",
+      "calificacion": -1
+    },
+    {
+      "mensaje": "hola",
+      "respuesta": "¡Hola de nuevo! ¿Qué te gustaría hacer hoy, alguna actividad o hobby que te interese?",
+      "accion_rl": "profundizar_tema",
+      "calificacion": 1
+    },
+    {
+      "mensaje": "pastel",
+      "respuesta": "¡Hola! ¿Cómo te encuentras hoy? Espero que estés teniendo un buen día.",
+      "accion_rl": "saludar_amigable",
+      "calificacion": -1
+    },
+    {
+      "mensaje": "pastel",
+      "respuesta": "¡Hola! ¿Cómo te encuentras hoy?",
+      "accion_rl": "saludar_amigable",
+      "calificacion": -1
+    },
+    {
+      "mensaje": "pastel",
+      "respuesta": "¡Hola! ¿Cómo te encuentras hoy?",
+      "accion_rl": "saludar_amigable",
+      "calificacion": -1
+    },
+    {
+      "mensaje": "Pastel",
+      "respuesta": "¡Hola! ¿Cómo te encuentras hoy?",
+      "accion_rl": "saludar_amigable",
+      "calificacion": -1
+    },
+    {
+      "mensaje": "hay otras opciones??",
+      "respuesta": "No tengo información sobre otras series de zombies. Lo siento.",
+      "accion_rl": "saludar_amigable",
+      "calificacion": 1
+    },
+    {
+      "mensaje": "oh está bien, no pasa nada",
+      "respuesta": "¡Entiendo! ¿Qué te gustaría hacer o conversar ahora?",
+      "accion_rl": "responder_tema",
+      "calificacion": -1
+    },
+    {
+      "mensaje": "oh está bien, no pasa nada",
+      "respuesta": "¡Entiendo! ¿Qué te gustaría hacer o conversar ahora?",
+      "accion_rl": "responder_tema",
+      "calificacion": -1
+    },
+    {
+      "mensaje": "oh está bien, no pasa nada",
+      "respuesta": "¡Entiendo! ¿Qué te gustaría hacer o conversar ahora?",
+      "accion_rl": "responder_tema",
+      "calificacion": -1
+    },
+    {
+      "mensaje": "nop",
+      "respuesta": "Entiendo, a veces la música es suficiente para relajarse. Por cierto, ¿has probado alguna receta nueva últimamente o hay algún platillo que te guste preparar?",
+      "accion_rl": "saludar_amigable",
+      "calificacion": -1
+    },
+    {
+      "mensaje": "ehh no?",
+      "respuesta": "¡Hola! ¿Cómo estás?",
+      "accion_rl": "saludar_amigable",
+      "calificacion": -1
+    },
+    {
+      "mensaje": "uhmm estoy pensando en eso pero no se me ocurre nada",
+      "respuesta": "Puedes dividir la preparación en bloques pequeños, por ejemplo una fase para mezclar, otra para hornear y otra para decorar, usando intervalos Pomodoro de 25 min para mantener la concentración. ¿Te gustaría probar con cupcakes o prefieres otro postre?",
+      "accion_rl": "responder_tema",
+      "calificacion": -1
+    },
+    {
+      "mensaje": "oh",
+      "respuesta": "¡Entiendo! ¿Te gustaría que te sugiera una receta sencilla y rápida para un postre?",
+      "accion_rl": "conversar_cotidiano",
+      "calificacion": -1
+    },
+    {
+      "mensaje": "oh",
+      "respuesta": "¡Entiendo! ¿Te gustaría que te sugiera una receta sencilla y rápida para un postre?",
+      "accion_rl": "conversar_cotidiano",
+      "calificacion": -1
+    },
+    {
+      "mensaje": "oh",
+      "respuesta": "¡Entiendo! ¿Te gustaría que te sugiera una receta sencilla y rápida para un postre?",
+      "accion_rl": "conversar_cotidiano",
+      "calificacion": -1
+    },
+    {
+      "mensaje": "oh",
+      "respuesta": "¡Entiendo! ¿Te gustaría que te sugiera una receta sencilla y rápida para un postre?",
+      "accion_rl": "conversar_cotidiano",
+      "calificacion": 1
+    },
+    {
+      "mensaje": "nop",
+      "respuesta": "¡Entiendo! Para la mesa del postre, ¿te gustaría una decoración con colores pastel y algunas flores comestibles, o prefieres algo más atrevido como frutas tropicales?",
+      "accion_rl": "conversar_cotidiano",
+      "calificacion": -1
+    },
+    {
+      "mensaje": "no por ahora y tu?",
+      "respuesta": "Yo estoy trabajando como un agente de refuerzo, aprendiendo de cada interacción. ¿Te gustaría conversar un poco más sobre cómo funciona?",
+      "accion_rl": "responder_tema",
+      "calificacion": -1
+    },
+    {
+      "mensaje": "si",
+      "respuesta": "¡Claro! Básicamente aprendo de cada intercambio, ajustando mis respuestas según lo que funciona mejor. ¿Te gustaría saber más sobre el proceso de entrenamiento o prefieres ejemplos de cómo aplico lo aprendido?",
+      "accion_rl": "conversar_cotidiano",
+      "calificacion": -1
+    },
+    {
+      "mensaje": "si por favor",
+      "respuesta": "¡Suena bien! Cuéntame más sobre eso. ¿Qué es lo que más te gusta hacer para relajarte?",
+      "accion_rl": "conversar_cotidiano",
+      "calificacion": -1
+    },
+    {
+      "mensaje": "peliculas",
+      "respuesta": "¡Hey, hola! ¿Qué tal todo? Cuéntame, ¿cómo estás?",
+      "accion_rl": "saludar_amigable",
+      "calificacion": -1
+    },
+    {
+      "mensaje": "bien y tu?",
+      "respuesta": "Soy Cronos, tu compañero de conversación. Me gusta aprender de lo que hablamos; por cierto, ¿qué es lo más interesante que te ha pasado esta semana?",
+      "accion_rl": "conversar_cotidiano",
+      "calificacion": -1
+    },
+    {
+      "mensaje": "que mirar pelicula",
+      "respuesta": "Si te gusta la ciencia ficción, podrías ver “Interestelar”. ¿Te llama la atención ese estilo?",
+      "accion_rl": "responder_tema",
+      "calificacion": 1
+    },
+    {
+      "mensaje": "Puedes crear un programa en python?",
+      "respuesta": "Claro, aquí tienes un pequeño script que muestra “Hola Mundo” usando Python:\n```python\nprint(\"Hola Mundo\")\n```\n¿Te gustaría ver un ejemplo usando alguna de sus librerías?",
+      "accion_rl": "responder_tema",
+      "calificacion": 1
+    }
+  ]
+}

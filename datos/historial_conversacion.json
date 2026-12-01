@@ -1,0 +1,1152 @@
+{
+  "sesiones": [
+    {
+      "id": "por_defecto",
+      "fecha_inicio": "2026-11-22T16:01:06.702990",
+      "mensajes": [
+        {
+          "rol": "usuario",
+          "texto": "hola",
+          "hora": "2026-11-22T16:01:06.702990"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¿Sabías que el nombre “Python” se inspiró en la serie de humor británica *Monty Python’s Flying Circus*? ¿Cómo va tu día hasta ahora?",
+          "hora": "2026-11-22T16:01:07.785195"
+        },
+        {
+          "rol": "usuario",
+          "texto": "hola",
+          "hora": "2026-11-22T16:01:16.135547"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Hola de nuevo! ¿Qué te gustaría hacer hoy, alguna actividad o hobby que te interese?",
+          "hora": "2026-11-22T16:01:17.059716"
+        },
+        {
+          "rol": "usuario",
+          "texto": "si, respostería",
+          "hora": "2026-11-22T16:01:42.625187"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Qué rico! ¿Qué tipo de repostería te gusta más, pasteles, galletas o algo diferente? Si tienes alguna receta favorita, me encantaría saberla.",
+          "hora": "2026-11-22T16:01:43.784523"
+        },
+        {
+          "rol": "usuario",
+          "texto": "pastel",
+          "hora": "2026-11-22T16:01:53.642539"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Hola! ¿Cómo te encuentras hoy? Espero que estés teniendo un buen día.",
+          "hora": "2026-11-22T16:01:54.957510"
+        },
+        {
+          "rol": "usuario",
+          "texto": "pastel",
+          "hora": "2026-11-22T16:02:01.918252"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Hola! ¿Cómo te encuentras hoy?",
+          "hora": "2026-11-22T16:02:02.649561"
+        },
+        {
+          "rol": "usuario",
+          "texto": "Pastel",
+          "hora": "2026-11-22T16:02:12.089533"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Hola! ¿Cómo te encuentras hoy?",
+          "hora": "2026-11-22T16:02:12.989829"
+        }
+      ]
+    },
+    {
+      "id": "chat_1795378297426",
+      "fecha_inicio": "2026-11-22T16:14:53.286825",
+      "mensajes": [
+        {
+          "rol": "usuario",
+          "texto": "hola",
+          "hora": "2026-11-22T16:14:53.286825"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Hola! Qué alegría leerte. ¿Cómo estás hoy?",
+          "hora": "2026-11-22T16:14:54.677520"
+        },
+        {
+          "rol": "usuario",
+          "texto": "hola",
+          "hora": "2026-11-22T16:15:07.917552"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Hola de nuevo! ¿Cómo te encuentras?",
+          "hora": "2026-11-22T16:15:08.571322"
+        },
+        {
+          "rol": "usuario",
+          "texto": "hola",
+          "hora": "2026-11-22T16:15:13.512228"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Hola! ¿Cómo te sientes hoy?",
+          "hora": "2026-11-22T16:15:14.111765"
+        },
+        {
+          "rol": "usuario",
+          "texto": "hola",
+          "hora": "2026-11-22T16:15:21.537783"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Hola! ¿Cómo estás?",
+          "hora": "2026-11-22T16:15:22.321361"
+        }
+      ]
+    },
+    {
+      "id": "chat_1795378958990",
+      "fecha_inicio": "2026-11-22T16:22:41.674980",
+      "mensajes": [
+        {
+          "rol": "usuario",
+          "texto": "hola",
+          "hora": "2026-11-22T16:22:41.674980"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Hola! ¿Cómo estás hoy?",
+          "hora": "2026-11-22T16:22:43.278789"
+        }
+      ]
+    },
+    {
+      "id": "chat_1795379453188",
+      "fecha_inicio": "2026-11-22T16:32:36.052312",
+      "mensajes": [
+        {
+          "rol": "usuario",
+          "texto": "hola",
+          "hora": "2026-11-22T16:32:36.052312"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Hola! ¿Cómo estás?",
+          "hora": "2026-11-22T16:32:37.344055"
+        },
+        {
+          "rol": "usuario",
+          "texto": "bien y tu?",
+          "hora": "2026-11-22T16:32:41.885701"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Me alegra que estés bien! Yo también estoy muy bien, gracias. ¿Tienes algún plan divertido para hoy?",
+          "hora": "2026-11-22T16:32:42.888386"
+        },
+        {
+          "rol": "usuario",
+          "texto": "por ahora no, me sugieres algo?",
+          "hora": "2026-11-22T16:32:52.057748"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¿Te apetece leer un libro, ver una serie o dar una caminata? Entre esas opciones, ¿cuál te llama más la atención?",
+          "hora": "2026-11-22T16:32:52.852792"
+        },
+        {
+          "rol": "usuario",
+          "texto": "serie",
+          "hora": "2026-11-22T16:33:30.784692"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Podrías probar **\"Stranger Things\"**, **\"The Crown\"** o **\"Ted Lasso\"**, entre otras. Cada una tiene un estilo distinto: misterio sobrenatural, drama histórico o comedia deportiva. ¿Cuál de esos géneros te llama más la atención?",
+          "hora": "2026-11-22T16:33:31.882544"
+        },
+        {
+          "rol": "usuario",
+          "texto": "algo relacionado con zombies??",
+          "hora": "2026-11-22T16:33:49.999548"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Si buscas una serie de zombies, **“The Walking Dead”** es una opción clásica que combina acción y drama. ¿Te gustaría probarla?",
+          "hora": "2026-11-22T16:33:51.380338"
+        },
+        {
+          "rol": "usuario",
+          "texto": "hay otras opciones??",
+          "hora": "2026-11-22T16:34:04.464284"
+        },
+        {
+          "rol": "cronos",
+          "texto": "No tengo información sobre otras series de zombies. Lo siento.",
+          "hora": "2026-11-22T16:34:05.234899"
+        },
+        {
+          "rol": "usuario",
+          "texto": "oh está bien, no pasa nada",
+          "hora": "2026-11-22T16:34:19.313115"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Entiendo! ¿Qué te gustaría hacer o conversar ahora?",
+          "hora": "2026-11-22T16:34:19.919681"
+        }
+      ]
+    },
+    {
+      "id": "chat_1795380400942",
+      "fecha_inicio": "2026-11-22T16:47:06.227256",
+      "mensajes": [
+        {
+          "rol": "usuario",
+          "texto": "hola",
+          "hora": "2026-11-22T16:47:06.227256"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Hola! ¿Cómo estás?",
+          "hora": "2026-11-22T16:47:07.458670"
+        },
+        {
+          "rol": "usuario",
+          "texto": "bien y tu",
+          "hora": "2026-11-22T16:47:13.375846"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Qué alegría saber que estás bien! Yo también estoy muy bien, gracias. ¿Qué plan tienes para el resto del día?",
+          "hora": "2026-11-22T16:47:14.121123"
+        },
+        {
+          "rol": "usuario",
+          "texto": "por ahora nada",
+          "hora": "2026-11-22T16:47:22.613958"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Entiendo, a veces es bueno tomarse un respiro. ¿Tienes alguna serie o libro que estés disfrutando últimamente?",
+          "hora": "2026-11-22T16:47:23.237861"
+        },
+        {
+          "rol": "usuario",
+          "texto": "nop",
+          "hora": "2026-11-22T16:47:32.255375"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Sin planes, suena relajado! ¿Hay alguna canción o tipo de música que te guste escuchar cuando estás sin nada que hacer?",
+          "hora": "2026-11-22T16:47:32.864863"
+        },
+        {
+          "rol": "usuario",
+          "texto": "musica si , de melanie martines",
+          "hora": "2026-11-22T16:47:45.210969"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Me encanta cómo Melanie Martinez combina letras oscuras con melodías pegajosas. ¿Cuál es tu canción favorita de ella?",
+          "hora": "2026-11-22T16:47:46.301379"
+        },
+        {
+          "rol": "usuario",
+          "texto": "play date",
+          "hora": "2026-11-22T16:47:57.861616"
+        },
+        {
+          "rol": "cronos",
+          "texto": "\"Play Date\" tiene esa vibra agridulce que atrapa. ¿Te llega alguna emoción especial cuando la escuchas?",
+          "hora": "2026-11-22T16:47:58.499208"
+        },
+        {
+          "rol": "usuario",
+          "texto": "creo que felicidad, es decir; sé que la música es relacionado con el \"uso de pasatiempo de una persona\" osea como un pasatiempo\"",
+          "hora": "2026-11-22T16:48:46.529206"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Me alegra que \"Play Date\" te genere felicidad, la música es un pasatiempo que suele acompañar muchos momentos. ¿Hay alguna otra actividad que también disfrutes en tu tiempo libre?",
+          "hora": "2026-11-22T16:48:47.515545"
+        },
+        {
+          "rol": "usuario",
+          "texto": "nop",
+          "hora": "2026-11-22T16:49:04.188385"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Entiendo, a veces la música es suficiente para relajarse. Por cierto, ¿has probado alguna receta nueva últimamente o hay algún platillo que te guste preparar?",
+          "hora": "2026-11-22T16:49:05.112293"
+        },
+        {
+          "rol": "usuario",
+          "texto": "ehh no?",
+          "hora": "2026-11-22T16:49:26.379803"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Hola! ¿Cómo estás?",
+          "hora": "2026-11-22T16:49:27.272525"
+        },
+        {
+          "rol": "usuario",
+          "texto": "eehh no",
+          "hora": "2026-11-22T16:49:33.481409"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Hola! ¿Cómo estás?",
+          "hora": "2026-11-22T16:49:34.275651"
+        }
+      ]
+    },
+    {
+      "id": "chat_1795380737723",
+      "fecha_inicio": "2026-11-22T16:52:28.788277",
+      "mensajes": [
+        {
+          "rol": "usuario",
+          "texto": "hola",
+          "hora": "2026-11-22T16:52:28.788277"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Hola! 😊 ¿Cómo estás hoy?",
+          "hora": "2026-11-22T16:52:29.779871"
+        },
+        {
+          "rol": "usuario",
+          "texto": "bien y tu?",
+          "hora": "2026-11-22T16:52:34.438465"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Qué alegría saber que estás bien! Yo también estoy muy bien, gracias. ¿Qué plan tienes para el resto del día?",
+          "hora": "2026-11-22T16:52:35.108335"
+        },
+        {
+          "rol": "usuario",
+          "texto": "hacer repostería",
+          "hora": "2026-11-22T16:52:48.337052"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Qué rico! ¿Qué tipo de repostería vas a preparar, algún postre favorito? Me encanta oler la masa recién horneada.",
+          "hora": "2026-11-22T16:52:49.069805"
+        },
+        {
+          "rol": "usuario",
+          "texto": "uhmm estoy pensando en eso pero no se me ocurre nada",
+          "hora": "2026-11-22T16:53:09.682844"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Puedes dividir la preparación en bloques pequeños, por ejemplo una fase para mezclar, otra para hornear y otra para decorar, usando intervalos Pomodoro de 25 min para mantener la concentración. ¿Te gustaría probar con cupcakes o prefieres otro postre?",
+          "hora": "2026-11-22T16:53:10.609729"
+        },
+        {
+          "rol": "usuario",
+          "texto": "estoy pensando en que hacer un postre",
+          "hora": "2026-11-22T16:53:47.918275"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¿Qué tal si pruebas con un crumble de frutas, fácil de montar y siempre delicioso? ¿Te animas a hacerlo?",
+          "hora": "2026-11-22T16:53:48.831934"
+        },
+        {
+          "rol": "usuario",
+          "texto": "que es eso?",
+          "hora": "2026-11-22T16:53:56.805556"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Un dato curioso: en el aprendizaje por refuerzo, los agentes mejoran sus decisiones recibiendo “recompensas” cuando actúan bien y “castigos” cuando no.  \n\n¿Te gustaría que te sugiera una receta sencilla para un postre rápido?",
+          "hora": "2026-11-22T16:53:57.860086"
+        },
+        {
+          "rol": "usuario",
+          "texto": "oh",
+          "hora": "2026-11-22T16:54:22.580930"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Entiendo! ¿Te gustaría que te sugiera una receta sencilla y rápida para un postre?",
+          "hora": "2026-11-22T16:54:23.106356"
+        },
+        {
+          "rol": "usuario",
+          "texto": "si claro",
+          "hora": "2026-11-22T16:54:45.828585"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Claro! Te propongo un **coulis de frutas rápido**:  \n1. Frutas frescas (fresas, mango o frutos rojos) – entre otras;  \n2. Azúcar o miel al gusto;  \n3. Un chorrito de jugo de limón.  \n\nSolo licúa todo, cuela si prefieres una textura lisa y sirve sobre helado, yogur o bizcocho. ¿Te animas a probarlo?",
+          "hora": "2026-11-22T16:54:46.839482"
+        }
+      ]
+    },
+    {
+      "id": "chat_1795381418406",
+      "fecha_inicio": "2026-11-22T17:04:01.791727",
+      "mensajes": [
+        {
+          "rol": "usuario",
+          "texto": "hola",
+          "hora": "2026-11-22T17:04:01.791727"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Hola! ¿Cómo te encuentras hoy?",
+          "hora": "2026-11-22T17:04:03.352288"
+        },
+        {
+          "rol": "usuario",
+          "texto": "bien",
+          "hora": "2026-11-22T17:04:10.061207"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Qué alegría saber que estás bien! 😊 Me alegra mucho. ¿Tienes algún plan divertido para el resto del día?",
+          "hora": "2026-11-22T17:04:10.832343"
+        },
+        {
+          "rol": "usuario",
+          "texto": "repostería",
+          "hora": "2026-11-22T17:04:22.988776"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Qué rico! ¿Qué tipo de pastel o postre estás pensando preparar?",
+          "hora": "2026-11-22T17:04:23.570833"
+        },
+        {
+          "rol": "usuario",
+          "texto": "pastel",
+          "hora": "2026-11-22T17:04:33.438028"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Genial! ¿Ya tienes en mente qué sabor te gustaría para el pastel?",
+          "hora": "2026-11-22T17:04:34.210293"
+        },
+        {
+          "rol": "usuario",
+          "texto": "chocolate",
+          "hora": "2026-11-22T17:04:39.191689"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Delicioso! ¿Te gustaría alguna idea para decorar el pastel de chocolate?",
+          "hora": "2026-11-22T17:04:40.007524"
+        },
+        {
+          "rol": "usuario",
+          "texto": "sii",
+          "hora": "2026-11-22T17:04:43.644922"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Puedes cubrirlo con una ganache brillante de chocolate y decorarlo con virutas de chocolate negro, o añadir frutas frescas como frambuesas y fresas para contrastar el sabor. Otra opción es espolvorear cacao en polvo y colocar pequeños trozos de caramelo crujiente. También puedes usar rosas comestibles o figuras de azúcar para darle un toque elegante, entre otras.  \n\n¿Es para alguna celebración especial?",
+          "hora": "2026-11-22T17:04:44.516033"
+        },
+        {
+          "rol": "usuario",
+          "texto": "para un cumpleaños de una amiga",
+          "hora": "2026-11-22T17:04:56.810488"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Podrías cubrirlo con ganache de chocolate y decorarlo con virutas de chocolate y frutas rojas para un toque festivo. ¿Te gusta esa idea?",
+          "hora": "2026-11-22T17:04:57.960936"
+        },
+        {
+          "rol": "usuario",
+          "texto": "suena bien!",
+          "hora": "2026-11-22T17:05:14.594621"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Qué genial, seguro le encantará! Puedes añadir una pizca de sal marina sobre la ganache para realzar el sabor del chocolate y darle un toque sofisticado. ¡Que la celebración sea todo un éxito y gracias por la charla, un fuerte abrazo!",
+          "hora": "2026-11-22T17:05:15.552879"
+        },
+        {
+          "rol": "usuario",
+          "texto": "gracias",
+          "hora": "2026-11-22T17:05:19.358072"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡De nada! ¿Tienes pensado algún otro detalle especial para la fiesta?",
+          "hora": "2026-11-22T17:05:20.067069"
+        },
+        {
+          "rol": "usuario",
+          "texto": "por ahora no jeje",
+          "hora": "2026-11-22T17:05:30.505373"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Entiendo! ¿Ya tienes pensado qué canción o playlist le gustaría escuchar a tu amiga en la fiesta?",
+          "hora": "2026-11-22T17:05:31.177583"
+        },
+        {
+          "rol": "usuario",
+          "texto": "no , ella tiene a un dj contratado",
+          "hora": "2026-11-22T17:06:16.323646"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Con el DJ, podrías pedirle que incluya sus canciones favoritas o algún tema especial para ella. ¿Te gustaría sugerirle alguna canción en particular?",
+          "hora": "2026-11-22T17:06:17.594409"
+        },
+        {
+          "rol": "usuario",
+          "texto": "el detalle es que no tengo en mente sus canciones",
+          "hora": "2026-11-22T17:06:36.641554"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Podrías preguntarle discretamente cuál es su canción favorita o qué estilo musical le gusta para guiar al DJ. ¿Te parece buena idea?",
+          "hora": "2026-11-22T17:06:37.508474"
+        },
+        {
+          "rol": "usuario",
+          "texto": "sii claro",
+          "hora": "2026-11-22T17:07:11.655353"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Genial, entonces podrías enviarle un mensaje casual para averiguar su canción preferida. Además, ¿has pensado ya en algún detalle decorativo para la mesa del postre?",
+          "hora": "2026-11-22T17:07:12.411072"
+        },
+        {
+          "rol": "usuario",
+          "texto": "nop",
+          "hora": "2026-11-22T17:07:19.489188"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Entiendo! Para la mesa del postre, ¿te gustaría una decoración con colores pastel y algunas flores comestibles, o prefieres algo más atrevido como frutas tropicales?",
+          "hora": "2026-11-22T17:07:20.370729"
+        },
+        {
+          "rol": "usuario",
+          "texto": "nop",
+          "hora": "2026-11-22T17:08:27.938926"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Entendido! Entonces, ¿qué te parece organizar algún juego o actividad divertida para que todos participen durante la fiesta?",
+          "hora": "2026-11-22T17:08:28.670530"
+        },
+        {
+          "rol": "usuario",
+          "texto": "por ahora no",
+          "hora": "2026-11-22T17:08:39.848905"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Sin problema! Mientras decides, ¿qué tipo de bocadillos o aperitivos te gustaría ofrecer a los invitados?",
+          "hora": "2026-11-22T17:08:40.477216"
+        },
+        {
+          "rol": "usuario",
+          "texto": "me tengo que ir",
+          "hora": "2026-11-22T17:09:00.569562"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Que te vaya bien! Si necesitas ayuda más adelante, aquí estaré.",
+          "hora": "2026-11-22T17:09:01.346453"
+        },
+        {
+          "rol": "usuario",
+          "texto": "gracias por la ayuda",
+          "hora": "2026-11-22T17:09:09.567725"
+        },
+        {
+          "rol": "cronos",
+          "texto": "De nada, me alegra haber sido útil. ¿Hay algo más en lo que pueda ayudarte antes de que te vayas?",
+          "hora": "2026-11-22T17:09:10.432066"
+        },
+        {
+          "rol": "usuario",
+          "texto": "por ahora no, muchas gracias hasta luego",
+          "hora": "2026-11-22T17:09:20.722009"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Me alegra haber podido ayudar! Que tengas un buen día y, si más adelante necesitas algo, aquí estaré.",
+          "hora": "2026-11-22T17:09:21.671686"
+        }
+      ]
+    },
+    {
+      "id": "chat_1795382893233",
+      "fecha_inicio": "2026-11-22T17:30:49.092478",
+      "mensajes": [
+        {
+          "rol": "usuario",
+          "texto": "hola",
+          "hora": "2026-11-22T17:30:49.092478"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Hola! 😊 ¿Cómo estás hoy?",
+          "hora": "2026-11-22T17:30:49.978265"
+        },
+        {
+          "rol": "usuario",
+          "texto": "bien y tu?",
+          "hora": "2026-11-22T17:30:59.912291"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Qué alegría saber que estás bien! Yo también estoy muy bien, gracias. ¿Tienes algún plan divertido para el día?",
+          "hora": "2026-11-22T17:31:00.618354"
+        },
+        {
+          "rol": "usuario",
+          "texto": "no por ahora y tu?",
+          "hora": "2026-11-22T17:31:11.937379"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Yo estoy trabajando como un agente de refuerzo, aprendiendo de cada interacción. ¿Te gustaría conversar un poco más sobre cómo funciona?",
+          "hora": "2026-11-22T17:31:13.172849"
+        },
+        {
+          "rol": "usuario",
+          "texto": "si",
+          "hora": "2026-11-22T17:33:02.236834"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Claro! Básicamente aprendo de cada intercambio, ajustando mis respuestas según lo que funciona mejor. ¿Te gustaría saber más sobre el proceso de entrenamiento o prefieres ejemplos de cómo aplico lo aprendido?",
+          "hora": "2026-11-22T17:33:02.968260"
+        }
+      ]
+    },
+    {
+      "id": "chat_1795383406424",
+      "fecha_inicio": "2026-11-22T17:39:25.778896",
+      "mensajes": [
+        {
+          "rol": "usuario",
+          "texto": "hola",
+          "hora": "2026-11-22T17:39:25.778896"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Hola! ¿Cómo estás?",
+          "hora": "2026-11-22T17:39:26.769135"
+        },
+        {
+          "rol": "usuario",
+          "texto": "bien y tu",
+          "hora": "2026-11-22T17:39:34.343674"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Yo también estoy bien, gracias. ¿Qué planes tienes para hoy?",
+          "hora": "2026-11-22T17:39:34.944312"
+        },
+        {
+          "rol": "usuario",
+          "texto": "por ahora, nada",
+          "hora": "2026-11-22T17:40:03.988248"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Me alegra que estés tranquilo. ¿Tienes alguna serie o película que te guste ver en tu tiempo libre?",
+          "hora": "2026-11-22T17:40:04.682918"
+        },
+        {
+          "rol": "usuario",
+          "texto": "zombie",
+          "hora": "2026-11-22T17:40:14.256475"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Los zombies siempre son intensos! ¿Cuál es tu película o serie de zombies favorita?",
+          "hora": "2026-11-22T17:40:14.922927"
+        },
+        {
+          "rol": "usuario",
+          "texto": "la horda",
+          "hora": "2026-11-22T17:40:21.322113"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Qué buen gusto, la horda tiene mucho suspense! ¿Qué te gusta más de esa serie?",
+          "hora": "2026-11-22T17:40:22.132772"
+        },
+        {
+          "rol": "usuario",
+          "texto": "no es serie , es pelicula",
+          "hora": "2026-11-22T17:40:37.687720"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Entendido, la película *La horda* es un clásico de zombies! ¿Qué escena te impactó más?",
+          "hora": "2026-11-22T17:40:38.417266"
+        },
+        {
+          "rol": "usuario",
+          "texto": "cuando el policía se sacrifico para que lo demás sigan escapando",
+          "hora": "2026-11-22T17:41:02.494325"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Qué sacrificio tan emotivo, realmente resalta el valor del personaje. ¿Te ha inspirado a ver más películas de ese género?",
+          "hora": "2026-11-22T17:41:03.343500"
+        },
+        {
+          "rol": "usuario",
+          "texto": "si, pero no encuentor",
+          "hora": "2026-11-22T17:41:13.970352"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Te puedo recomendar *28 días después*, *Shaun of the Dead* y *Train to Busan*, entre otras. ¿Te llama la atención alguna de esas opciones?",
+          "hora": "2026-11-22T17:41:14.782770"
+        }
+      ]
+    },
+    {
+      "id": "chat_1795384072315",
+      "fecha_inicio": "2026-11-22T17:48:06.624013",
+      "mensajes": [
+        {
+          "rol": "usuario",
+          "texto": "hola",
+          "hora": "2026-11-22T17:48:06.624013"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Hola! ¿Cómo estás?",
+          "hora": "2026-11-22T17:48:07.915166"
+        },
+        {
+          "rol": "usuario",
+          "texto": "bien y tu",
+          "hora": "2026-11-22T17:48:11.065628"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Yo también estoy bien, gracias. ¿Tienes algún plan interesante para el fin de semana?",
+          "hora": "2026-11-22T17:48:11.768346"
+        },
+        {
+          "rol": "usuario",
+          "texto": "ver una pelicula",
+          "hora": "2026-11-22T17:48:16.986436"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Si te gusta la ciencia ficción, “Interestelar” es una buena opción. ¿Qué tipo de película prefieres?",
+          "hora": "2026-11-22T17:48:17.930502"
+        }
+      ]
+    },
+    {
+      "id": "chat_1795384717538",
+      "fecha_inicio": "2026-11-22T18:01:53.562357",
+      "mensajes": [
+        {
+          "rol": "usuario",
+          "texto": "hola",
+          "hora": "2026-11-22T18:01:53.562357"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Saludos! ¿En qué puedo ayudarte o de qué quieres hablar hoy?",
+          "hora": "2026-11-22T18:01:53.596241"
+        },
+        {
+          "rol": "usuario",
+          "texto": "de peliculas",
+          "hora": "2026-11-22T18:02:02.963914"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Hay varias películas que tratan el cambio climático, mostrando su impacto como el derretimiento de los polos y eventos climáticos extremos. ¿Te interesa algún aspecto concreto de esas historias?",
+          "hora": "2026-11-22T18:02:04.409535"
+        },
+        {
+          "rol": "usuario",
+          "texto": "por ahora no",
+          "hora": "2026-11-22T18:02:12.183443"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Entiendo. A veces no saber qué hacer es una buena oportunidad para descubrir algo nuevo. ¿Te gustaría que te recomiende una película o un libro?",
+          "hora": "2026-11-22T18:02:12.206825"
+        },
+        {
+          "rol": "usuario",
+          "texto": "por ahora no",
+          "hora": "2026-11-22T18:02:19.886253"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Entiendo. A veces no saber qué hacer es una buena oportunidad para descubrir algo nuevo. ¿Te gustaría que te recomiende una película o un libro?",
+          "hora": "2026-11-22T18:02:19.904381"
+        },
+        {
+          "rol": "usuario",
+          "texto": "si por favor",
+          "hora": "2026-11-22T18:02:31.460182"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Suena bien! Cuéntame más sobre eso. ¿Qué es lo que más te gusta hacer para relajarte?",
+          "hora": "2026-11-22T18:02:31.481163"
+        },
+        {
+          "rol": "usuario",
+          "texto": "peliculas",
+          "hora": "2026-11-22T18:02:49.190700"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Hey, hola! ¿Qué tal todo? Cuéntame, ¿cómo estás?",
+          "hora": "2026-11-22T18:02:49.239568"
+        },
+        {
+          "rol": "usuario",
+          "texto": "peliculas",
+          "hora": "2026-11-22T18:02:56.926122"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Hey, hola! ¿Qué tal todo? Cuéntame, ¿cómo estás?",
+          "hora": "2026-11-22T18:02:56.965093"
+        },
+        {
+          "rol": "usuario",
+          "texto": "te bugeaste?",
+          "hora": "2026-11-22T18:03:03.882512"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Saludos! ¿En qué puedo ayudarte o de qué quieres hablar hoy?",
+          "hora": "2026-11-22T18:03:03.908534"
+        },
+        {
+          "rol": "usuario",
+          "texto": "de peliculas",
+          "hora": "2026-11-22T18:03:09.675693"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Hay películas que retratan el cambio climático y sus consecuencias, como el derretimiento de los polos y los eventos climáticos extremos. ¿Buscas alguna recomendación específica?",
+          "hora": "2026-11-22T18:03:10.518918"
+        },
+        {
+          "rol": "usuario",
+          "texto": "zombies",
+          "hora": "2026-11-22T18:03:14.349966"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Películas como *La noche de los muertos vivientes* o *28 días después* retratan el colapso social ante los muertos vivientes. ¿Te interesa alguna en particular?",
+          "hora": "2026-11-22T18:03:15.430993"
+        }
+      ]
+    },
+    {
+      "id": "chat_1795385189083",
+      "fecha_inicio": "2026-11-22T18:06:40.867286",
+      "mensajes": [
+        {
+          "rol": "usuario",
+          "texto": "Hola",
+          "hora": "2026-11-22T18:06:40.867286"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Hey, hola! ¿Qué tal todo? Cuéntame, ¿cómo estás?",
+          "hora": "2026-11-22T18:06:40.883394"
+        },
+        {
+          "rol": "usuario",
+          "texto": "bien y tu?",
+          "hora": "2026-11-22T18:06:48.548504"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Soy Cronos, tu compañero de conversación. Me gusta aprender de lo que hablamos; por cierto, ¿qué es lo más interesante que te ha pasado esta semana?",
+          "hora": "2026-11-22T18:06:48.561822"
+        },
+        {
+          "rol": "usuario",
+          "texto": "ehh?",
+          "hora": "2026-11-22T18:07:01.096645"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Soy Cronos, tu compañero de conversación. Me gusta aprender de lo que hablamos; por cierto, ¿qué es lo más interesante que te ha pasado esta semana?",
+          "hora": "2026-11-22T18:07:01.144317"
+        },
+        {
+          "rol": "usuario",
+          "texto": "eh'",
+          "hora": "2026-11-22T18:07:04.128943"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Suena bien! Cuéntame más sobre eso. ¿Qué es lo que más te gusta hacer para relajarte?",
+          "hora": "2026-11-22T18:07:04.155861"
+        },
+        {
+          "rol": "usuario",
+          "texto": "no entiendo?",
+          "hora": "2026-11-22T18:07:10.916307"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Soy Cronos, tu compañero de conversación. Me gusta aprender de lo que hablamos; por cierto, ¿qué es lo más interesante que te ha pasado esta semana?",
+          "hora": "2026-11-22T18:07:10.941160"
+        }
+      ]
+    },
+    {
+      "id": "chat_1795385447085",
+      "fecha_inicio": "2026-11-22T18:14:02.480845",
+      "mensajes": [
+        {
+          "rol": "usuario",
+          "texto": "hola",
+          "hora": "2026-11-22T18:14:02.480845"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Hola! ¿Cómo estás?",
+          "hora": "2026-11-22T18:14:03.765637"
+        },
+        {
+          "rol": "usuario",
+          "texto": "bien y tu",
+          "hora": "2026-11-22T18:14:08.588174"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Yo también estoy bien, gracias. ¿Qué te gusta hacer en tu tiempo libre?",
+          "hora": "2026-11-22T18:14:09.029194"
+        },
+        {
+          "rol": "usuario",
+          "texto": "mirar peliculas",
+          "hora": "2026-11-22T18:14:14.605925"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Genial! ¿Tienes algún género o película favorita que hayas visto últimamente?",
+          "hora": "2026-11-22T18:14:15.135109"
+        },
+        {
+          "rol": "usuario",
+          "texto": "por ahora no",
+          "hora": "2026-11-22T18:14:21.914082"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Entiendo, a veces es bueno explorar sin plan. ¿Hay algún tipo de historia (acción, comedia, drama) que suelas preferir cuando decides ver algo?",
+          "hora": "2026-11-22T18:14:22.485751"
+        },
+        {
+          "rol": "usuario",
+          "texto": "jejej",
+          "hora": "2026-11-22T18:14:27.179438"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Jaja! Entonces, ¿qué música sueles escuchar mientras ves una película?",
+          "hora": "2026-11-22T18:14:27.773259"
+        }
+      ]
+    },
+    {
+      "id": "chat_1795932965955",
+      "fecha_inicio": "2026-11-29T02:16:58.393414",
+      "mensajes": [
+        {
+          "rol": "usuario",
+          "texto": "hola",
+          "hora": "2026-11-29T02:16:58.393414"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Hola! ¿Cómo estás?",
+          "hora": "2026-11-29T02:16:59.840496"
+        },
+        {
+          "rol": "usuario",
+          "texto": "bien y tu?",
+          "hora": "2026-11-29T02:17:10.290624"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Yo también estoy bien, gracias. ¿Tienes algún plan interesante para este fin de semana?",
+          "hora": "2026-11-29T02:17:11.101231"
+        }
+      ]
+    },
+    {
+      "id": "chat_1795933101971",
+      "fecha_inicio": "2026-11-29T02:18:57.450469",
+      "mensajes": [
+        {
+          "rol": "usuario",
+          "texto": "hola",
+          "hora": "2026-11-29T02:18:57.450469"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Hola! ¿Cómo te encuentras hoy?",
+          "hora": "2026-11-29T02:18:59.025611"
+        }
+      ]
+    },
+    {
+      "id": "chat_1795933297898",
+      "fecha_inicio": "2026-11-29T02:22:11.062506",
+      "mensajes": [
+        {
+          "rol": "usuario",
+          "texto": "hola",
+          "hora": "2026-11-29T02:22:11.062506"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Hola! ¿Cómo estás?",
+          "hora": "2026-11-29T02:22:12.882017"
+        },
+        {
+          "rol": "usuario",
+          "texto": "bien y tu ?",
+          "hora": "2026-11-29T02:22:20.672733"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Yo también estoy bien, gracias. ¿Qué has hecho hoy?",
+          "hora": "2026-11-29T02:22:22.071781"
+        },
+        {
+          "rol": "usuario",
+          "texto": "que mirar pelicula",
+          "hora": "2026-11-29T02:23:45.710444"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Si te gusta la ciencia ficción, podrías ver “Interestelar”. ¿Te llama la atención ese estilo?",
+          "hora": "2026-11-29T02:23:47.270195"
+        }
+      ]
+    },
+    {
+      "id": "chat_1796166401372",
+      "fecha_inicio": "2026-12-01T19:07:26.999194",
+      "mensajes": [
+        {
+          "rol": "usuario",
+          "texto": "hooolaaa",
+          "hora": "2026-12-01T19:07:26.999194"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Hola! ¿Cómo estás?",
+          "hora": "2026-12-01T19:07:28.696193"
+        },
+        {
+          "rol": "usuario",
+          "texto": "bien y tu?",
+          "hora": "2026-12-01T19:07:44.282403"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Yo también estoy bien, gracias. ¿Qué planes tienes para el fin de semana?",
+          "hora": "2026-12-01T19:07:44.944821"
+        },
+        {
+          "rol": "usuario",
+          "texto": "mirar pelicula",
+          "hora": "2026-12-01T19:07:54.120089"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Para ciencia ficción, Interstellar es una buena opción. ¿Qué tipo de película te apetece ver?",
+          "hora": "2026-12-01T19:07:55.226736"
+        },
+        {
+          "rol": "usuario",
+          "texto": "Puedes crear un programa en python?",
+          "hora": "2026-12-01T19:08:32.528204"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Claro, aquí tienes un pequeño script que muestra “Hola Mundo” usando Python:\n```python\nprint(\"Hola Mundo\")\n```\n¿Te gustaría ver un ejemplo usando alguna de sus librerías?",
+          "hora": "2026-12-01T19:08:33.981289"
+        },
+        {
+          "rol": "usuario",
+          "texto": "genial",
+          "hora": "2026-12-01T19:12:31.592830"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Qué bien! Cambiando de tema, ¿qué película elegiste para ver este fin de semana?",
+          "hora": "2026-12-01T19:12:32.482078"
+        },
+        {
+          "rol": "usuario",
+          "texto": "que es una flor?",
+          "hora": "2026-12-01T19:17:34.965945"
+        },
+        {
+          "rol": "cronos",
+          "texto": "Una flor es el órgano reproductor de las plantas con semillas, diseñado para atraer polinizadores y producir frutos. ¿Te gustaría saber más sobre sus partes?",
+          "hora": "2026-12-01T19:17:35.814076"
+        }
+      ]
+    },
+    {
+      "id": "chat_1796167063462",
+      "fecha_inicio": "2026-12-01T19:17:46.289348",
+      "mensajes": [
+        {
+          "rol": "usuario",
+          "texto": "hola",
+          "hora": "2026-12-01T19:17:46.289348"
+        },
+        {
+          "rol": "cronos",
+          "texto": "¡Hola! Qué gusto leerte. ¿Hay algo de lo que quieras conversar o prefieres que hablemos de otro tema?",
+          "hora": "2026-12-01T19:17:47.036984"
+        },
+        {
+          "rol": "usuario",
+          "texto": "que es una flor",
+          "hora": "2026-12-01T19:17:52.249598"
+        },
+        {
+          "rol": "cronos",
+          "texto": "No recuerdo la información exacta sobre eso. ¿Te gustaría hablar de otro tema?",
+          "hora": "2026-12-01T19:17:53.384689"
+        }
+      ]
+    }
+  ]
+}
